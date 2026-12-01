@@ -1,0 +1,1 @@
+import AppRoutes from "./routes/AppRoutes"; export default function App(){return <><header className="nav"><a href="/">✳ ReactForge</a><span>STRUCTURE YOUR NEXT BIG IDEA</span><b>● SYSTEM READY</b></header><AppRoutes/></>;}
